@@ -17,12 +17,12 @@ body, html {
 }
 
 :root {
-  --primary: #80975d;
-  --primary-color: #80975d;
-  --secondary: #517757;
-  --accent: #aca598;
+  --primary: #6b8249;
+  --primary-color: #6b8249;
+  --secondary: #3f5c42;
+  --accent: #6a645a;
   --text: #2d3328;
-  --text-muted: #5a6454;
+  --text-muted: #4f5849;
   --background: #FFFFFF;
   --light-bg: #f4f7f1;
   --surface: #ffffff;
@@ -1342,6 +1342,52 @@ body:has(.header-over-hero) {
 
 .submit-button:hover {
   background: var(--secondary);
+}
+
+.contatti-form-section {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(129, 151, 93, 0.18);
+}
+
+.contatti-page-form {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 1.75rem;
+  border-radius: var(--section-radius);
+  background: var(--light-bg);
+  border: 1px solid rgba(129, 151, 93, 0.16);
+}
+
+.contatti-page-form .form-optional {
+  font-weight: 400;
+  color: var(--text-muted);
+  font-size: 0.9em;
+}
+
+.contatti-page-form .privacy-check {
+  align-items: flex-start;
+}
+
+.contatti-page-form .privacy-check input {
+  margin-top: 0.35rem;
+  flex-shrink: 0;
+}
+
+.contatti-form-note {
+  margin: 0.75rem 0 0;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.contatti-form-note.is-error {
+  color: #8a2f2f;
+}
+
+.form-group input:focus-visible,
+.form-group textarea:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
 }
 
 .contact-info {
@@ -7596,6 +7642,81 @@ a.hero-africa-chip:hover {
   flex-wrap: wrap;
   gap: 0.85rem;
   margin-top: 1.75rem;
+}
+
+.africa-donate-box {
+  margin-top: 1.75rem;
+  padding: 1.25rem 1.35rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(6px);
+  scroll-margin-top: calc(var(--header-offset, 90px) + 1rem);
+}
+
+.africa-donate-box h3 {
+  margin: 0 0 0.55rem;
+  font-size: 1.05rem;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.africa-donate-intro {
+  margin: 0 0 1rem !important;
+  font-size: 0.92rem;
+  opacity: 0.9;
+}
+
+.africa-donate-details {
+  margin: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.africa-donate-row {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.africa-donate-row dt {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.75;
+  color: #fff;
+}
+
+.africa-donate-row dd {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  color: #fff;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.africa-donate-row code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  word-break: break-word;
+}
+
+.africa-donate-box .copy-button--compact {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.africa-donate-box .copy-button--compact:hover {
+  background: rgba(255, 255, 255, 0.28);
+  color: #fff;
 }
 
 .africa-cta-btn {

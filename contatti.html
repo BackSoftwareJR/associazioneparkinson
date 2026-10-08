@@ -5,12 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contatti - Associazione Parkinson Canavese</title>
     <meta name="description" content="Contatta l'Associazione Parkinson Canavese per informazioni, supporto o per unirti a noi. Trova indirizzo, telefono ed email della sede legale.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contatti - Associazione Parkinson Canavese">
+    <meta property="og:description" content="Contatta l'Associazione Parkinson Canavese per informazioni, supporto o per unirti a noi. Trova indirizzo, telefono ed email della sede legale.">
+    <meta property="og:locale" content="it_IT">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Contatti - Associazione Parkinson Canavese">
+    <meta name="twitter:description" content="Contatta l'Associazione Parkinson Canavese per informazioni, supporto o per unirti a noi. Trova indirizzo, telefono ed email della sede legale.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css?v=233">
-    <script src="js/main.js?v=233" defer></script>
+    <link rel="stylesheet" href="css/style.css?v=234">
+    <script src="js/main.js?v=234" defer></script>
     <link rel="icon" type="image/png" href="images/logo.png">
 </head>
 <body>
@@ -31,7 +38,7 @@
                         <ul class="nav-menu">
                             <li><a href="index.html" class="nav-link">Home</a></li>
                             <li><a href="chi-siamo.html" class="nav-link">Chi Siamo</a></li>
-                            <li><a href="#" class="nav-link nav-link-sedi" id="sedi-dropdown-trigger">Sedi <i class="fas fa-chevron-down" aria-hidden="true"></i></a></li>
+                            <li><a href="#" class="nav-link nav-link-sedi" id="sedi-dropdown-trigger" aria-haspopup="dialog" aria-expanded="false">Sedi <i class="fas fa-chevron-down" aria-hidden="true"></i></a></li>
                             <li><a href="attivita.html" class="nav-link">Attività</a></li>
                             <li><a href="news.html" class="nav-link">News</a></li>
                             <li><a href="progetto-africa.html" class="nav-link">Progetto Africa</a></li>
@@ -191,6 +198,38 @@
                         <a href="mailto:assoparkinsoncanavese@virgilio.it" class="cta-button contatti-cta-outline"><i class="fas fa-envelope" aria-hidden="true"></i> Scrivici</a>
                     </div>
                 </aside>
+
+                <section class="contatti-form-section" id="modulo-contatto" aria-labelledby="form-heading">
+                    <header class="section-header">
+                        <p class="section-eyebrow"><i class="fas fa-paper-plane" aria-hidden="true"></i> Scrivici dal sito</p>
+                        <h2 id="form-heading" class="section-title">Modulo di contatto</h2>
+                        <p class="section-subtitle">Compila i campi: si aprirà il tuo client di posta con il messaggio già pronto verso assoparkinsoncanavese@virgilio.it.</p>
+                    </header>
+                    <form class="contact-form contatti-page-form" id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="contact-name">Nome e cognome</label>
+                            <input type="text" id="contact-name" name="name" autocomplete="name" required maxlength="120">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email</label>
+                            <input type="email" id="contact-email" name="email" autocomplete="email" required maxlength="120">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-phone">Telefono <span class="form-optional">(facoltativo)</span></label>
+                            <input type="tel" id="contact-phone" name="phone" autocomplete="tel" maxlength="40">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Messaggio</label>
+                            <textarea id="contact-message" name="message" rows="5" required maxlength="2000"></textarea>
+                        </div>
+                        <div class="form-group privacy-check">
+                            <input type="checkbox" id="contact-privacy" name="privacy" required>
+                            <label for="contact-privacy">Ho letto la <a href="privacy-policy.html">Privacy Policy</a> e acconsento al trattamento dei dati per rispondere alla richiesta.</label>
+                        </div>
+                        <button type="submit" class="submit-button">Invia messaggio</button>
+                        <p class="contatti-form-note" id="contact-form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </section>
             </div>
         </section>
 

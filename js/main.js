@@ -153,6 +153,9 @@ document.addEventListener('DOMContentLoaded', function() {
         dropdown.classList.remove('active');
         overlay.classList.remove('active');
         document.body.style.overflow = '';
+        sediLinks.forEach(function(link) {
+            link.setAttribute('aria-expanded', 'false');
+        });
     }
 
     function initHeroHeader() {
@@ -194,6 +197,9 @@ document.addEventListener('DOMContentLoaded', function() {
             dropdown.classList.add('active');
             overlay.classList.add('active');
             document.body.style.overflow = 'hidden';
+            sediLinks.forEach(function(trigger) {
+                trigger.setAttribute('aria-expanded', 'true');
+            });
             if (navWrapper && navWrapper.classList.contains('active')) {
                 closeMenu();
             }
@@ -904,4 +910,50 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     initFooterAccordions();
+
+    function initContactForm() {
+        const form = document.getElementById('contact-form');
+        if (!form) return;
+
+        const status = document.getElementById('contact-form-status');
+
+        form.addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            const name = (form.querySelector('#contact-name') || {}).value || '';
+            const email = (form.querySelector('#contact-email') || {}).value || '';
+            const phone = (form.querySelector('#contact-phone') || {}).value || '';
+            const message = (form.querySelector('#contact-message') || {}).value || '';
+            const privacy = form.querySelector('#contact-privacy');
+
+            if (!name.trim() || !email.trim() || !message.trim() || !(privacy && privacy.checked)) {
+                if (status) {
+                    status.textContent = 'Compila i campi obbligatori e accetta la Privacy Policy.';
+                    status.classList.add('is-error');
+                }
+                return;
+            }
+
+            const body = [
+                'Nome: ' + name.trim(),
+                'Email: ' + email.trim(),
+                phone.trim() ? 'Telefono: ' + phone.trim() : null,
+                '',
+                message.trim()
+            ].filter(Boolean).join('\n');
+
+            const mailto = 'mailto:assoparkinsoncanavese@virgilio.it'
+                + '?subject=' + encodeURIComponent('Contatto dal sito - ' + name.trim())
+                + '&body=' + encodeURIComponent(body);
+
+            if (status) {
+                status.textContent = 'Apertura del client di posta in corso…';
+                status.classList.remove('is-error');
+            }
+
+            window.location.href = mailto;
+        });
+    }
+
+    initContactForm();
 });

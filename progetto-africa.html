@@ -5,12 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Progetto Africa - Associazione Parkinsoniani del Canavese</title>
     <meta name="description" content="Scopri il Progetto Africa dell'Associazione Parkinsoniani del Canavese: sosteniamo MAISHA ONGD nella Repubblica Democratica del Congo.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Progetto Africa - Associazione Parkinsoniani del Canavese">
+    <meta property="og:description" content="Scopri il Progetto Africa dell'Associazione Parkinsoniani del Canavese: sosteniamo MAISHA ONGD nella Repubblica Democratica del Congo.">
+    <meta property="og:locale" content="it_IT">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Progetto Africa - Associazione Parkinsoniani del Canavese">
+    <meta name="twitter:description" content="Scopri il Progetto Africa dell'Associazione Parkinsoniani del Canavese: sosteniamo MAISHA ONGD nella Repubblica Democratica del Congo.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css?v=233">
-    <script src="js/main.js?v=233" defer></script>
+    <link rel="stylesheet" href="css/style.css?v=234">
+    <script src="js/main.js?v=234" defer></script>
     <link rel="icon" type="image/png" href="images/logo.png">
 </head>
 <body class="page-africa">
@@ -31,7 +38,7 @@
                         <ul class="nav-menu">
                             <li><a href="index.html" class="nav-link">Home</a></li>
                             <li><a href="chi-siamo.html" class="nav-link">Chi Siamo</a></li>
-                            <li><a href="#" class="nav-link nav-link-sedi" id="sedi-dropdown-trigger">Sedi <i class="fas fa-chevron-down" aria-hidden="true"></i></a></li>
+                            <li><a href="#" class="nav-link nav-link-sedi" id="sedi-dropdown-trigger" aria-haspopup="dialog" aria-expanded="false">Sedi <i class="fas fa-chevron-down" aria-hidden="true"></i></a></li>
                             <li><a href="attivita.html" class="nav-link">Attività</a></li>
                             <li><a href="news.html" class="nav-link">News</a></li>
                             <li><a href="progetto-africa.html" class="nav-link">Progetto Africa</a></li>
@@ -57,7 +64,7 @@
         <!-- Hero immersivo -->
         <section class="hero-africa" aria-labelledby="africa-page-heading">
             <div class="hero-africa-bg" aria-hidden="true">
-                <img src="images/new-images/africa3.jpeg" alt="" width="1920" height="1080" loading="eager">
+                <img src="images/new-images/africa1.jpeg" alt="" width="1920" height="1080" loading="eager">
             </div>
             <div class="hero-africa-overlay" aria-hidden="true"></div>
             <div class="hero-africa-inner container">
@@ -79,7 +86,7 @@
             <div class="container">
                 <div class="africa-intro-grid">
                     <figure class="africa-intro-visual reveal" data-reveal>
-                        <img src="images/new-images/africa4.jpeg" alt="Comunità locale supportata da MAISHA ONGD" width="560" height="640" loading="lazy">
+                        <img src="images/new-images/africa1.jpeg" alt="Progetto Maisha ONGD in Congo, sostenuto dall'associazione" width="560" height="640" loading="lazy">
                         <figcaption class="africa-intro-quote">
                             <i class="fas fa-quote-left" aria-hidden="true"></i>
                             <p>Maisha significa <strong>vita</strong> in lingala</p>
@@ -118,7 +125,7 @@
                 <div class="africa-projects-stack">
                     <article class="africa-project-card africa-project-card--kua reveal" data-reveal data-reveal-delay="1">
                         <div class="africa-project-card-media">
-                            <img src="images/new-images/africa1.jpeg" alt="Bambini durante le attività scolastiche del Progetto KUA" width="600" height="400" loading="lazy">
+                            <img src="images/new-images/africa1.jpeg" alt="Progetto Maisha: istruzione e supporto alle comunità in Congo" width="600" height="400" loading="lazy">
                             <span class="africa-project-card-badge"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Progetto KUA</span>
                         </div>
                         <div class="africa-project-card-body">
@@ -135,7 +142,7 @@
 
                     <article class="africa-project-card africa-project-card--padis reveal" data-reveal data-reveal-delay="2">
                         <div class="africa-project-card-media">
-                            <img src="images/new-images/africa2.jpeg" alt="Donne coinvolte nel Progetto PADIS di orticoltura comunitaria" width="600" height="400" loading="lazy">
+                            <img src="images/new-images/africa1.jpeg" alt="Progetto Maisha: empowerment e lavoro di comunità in Congo" width="600" height="400" loading="lazy">
                             <span class="africa-project-card-badge africa-project-card-badge--padis"><i class="fas fa-seedling" aria-hidden="true"></i> Progetto PADIS</span>
                         </div>
                         <div class="africa-project-card-body">
@@ -273,12 +280,59 @@
                         <p>Anche tu puoi diventare parte del Progetto Africa: con una donazione dedicata a Maisha (indicando la causale specifica) oppure partecipando alle nostre iniziative solidali.</p>
                         <p>Ogni contributo, piccolo o grande, si trasforma in istruzione, cure mediche e speranza per tante donne e tanti bambini.</p>
                         <div class="africa-cta-actions">
-                            <a href="donazioni.html" class="africa-cta-btn africa-cta-btn--primary">Dona Ora</a>
+                            <a href="#dona-maisha" class="africa-cta-btn africa-cta-btn--primary">Dona Ora</a>
                             <a href="contatti.html" class="africa-cta-btn africa-cta-btn--secondary">Contattaci</a>
                         </div>
+
+                        <aside class="africa-donate-box" id="dona-maisha" aria-labelledby="dona-maisha-heading">
+                            <h3 id="dona-maisha-heading"><i class="fas fa-university" aria-hidden="true"></i> Coordinate per donare a MAISHA</h3>
+                            <p class="africa-donate-intro">Effettua un bonifico indicando la causale dedicata. Ogni contributo sostiene istruzione e empowerment in Congo.</p>
+                            <dl class="africa-donate-details">
+                                <div class="africa-donate-row">
+                                    <dt>Intestazione</dt>
+                                    <dd>
+                                        <span>ASSOCIAZIONE PARKINSONIANI DEL CANAVESE</span>
+                                        <button type="button" class="copy-button copy-button--compact" data-copy="ASSOCIAZIONE PARKINSONIANI DEL CANAVESE" aria-label="Copia intestazione">
+                                            <i class="fas fa-copy" aria-hidden="true"></i>
+                                        </button>
+                                    </dd>
+                                </div>
+                                <div class="africa-donate-row">
+                                    <dt>Causale</dt>
+                                    <dd>
+                                        <span>Per Associazione MAISHA</span>
+                                        <button type="button" class="copy-button copy-button--compact" data-copy="Per Associazione MAISHA" aria-label="Copia causale">
+                                            <i class="fas fa-copy" aria-hidden="true"></i>
+                                        </button>
+                                    </dd>
+                                </div>
+                                <div class="africa-donate-row">
+                                    <dt>IBAN</dt>
+                                    <dd>
+                                        <code>IT70A 05387 30541 0000 42155740</code>
+                                        <button type="button" class="copy-button copy-button--compact" data-copy="IT70A0538730541000042155740" aria-label="Copia IBAN">
+                                            <i class="fas fa-copy" aria-hidden="true"></i>
+                                        </button>
+                                    </dd>
+                                </div>
+                                <div class="africa-donate-row">
+                                    <dt>BIC</dt>
+                                    <dd>
+                                        <code>BLOPIT22</code>
+                                        <button type="button" class="copy-button copy-button--compact" data-copy="BLOPIT22" aria-label="Copia BIC">
+                                            <i class="fas fa-copy" aria-hidden="true"></i>
+                                        </button>
+                                    </dd>
+                                </div>
+                                <div class="africa-donate-row">
+                                    <dt>Nome Banca</dt>
+                                    <dd><span>BPER Banca</span></dd>
+                                </div>
+                            </dl>
+                        </aside>
                     </div>
                     <figure class="africa-cta-visual" aria-hidden="true">
-                        <img src="images/new-images/africa3.jpeg" alt="" width="480" height="360" loading="lazy">
+                        <img src="images/new-images/africa1.jpeg" alt="" width="480" height="360" loading="lazy">
                     </figure>
                 </div>
             </div>

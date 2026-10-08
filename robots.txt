@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Aggiornare Sitemap con il dominio di produzione quando disponibile
+# Sitemap: https://www.esempio.it/sitemap.xml
