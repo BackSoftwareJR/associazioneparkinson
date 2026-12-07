@@ -394,7 +394,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     observer.unobserve(entry.target);
                 }
             });
-        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        }, { threshold: 0, rootMargin: '80px 0px 80px 0px' });
 
         reveals.forEach(el => observer.observe(el));
     }
@@ -974,7 +974,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         var dialog = document.createElement('dialog');
         dialog.className = 'lightbox';
-        dialog.innerHTML = '<button type="button" class="lightbox-close">Chiudi</button>';
+        dialog.innerHTML = '<div class="lightbox-stage"><div class="lightbox-bar"><button type="button" class="lightbox-close">Chiudi</button></div></div>';
         document.body.appendChild(dialog);
         var closeBtn = dialog.querySelector('.lightbox-close');
 
@@ -984,7 +984,15 @@ document.addEventListener('DOMContentLoaded', function() {
 
         closeBtn.addEventListener('click', close);
         dialog.addEventListener('click', function(event) {
-            if (event.target === dialog) close();
+            if (event.target.closest('img') || event.target.closest('.lightbox-close')) return;
+            close();
+        });
+        dialog.addEventListener('cancel', function(event) {
+            event.preventDefault();
+            close();
+        });
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape' && dialog.open) close();
         });
 
         links.forEach(function(link) {
@@ -996,7 +1004,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 var img = dialog.querySelector('img');
                 if (!img) {
                     img = document.createElement('img');
-                    dialog.appendChild(img);
+                    dialog.querySelector('.lightbox-stage').appendChild(img);
                 }
                 img.src = href;
                 img.alt = source ? (source.getAttribute('alt') || '') : '';
