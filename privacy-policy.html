@@ -12,21 +12,83 @@
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Privacy Policy - Associazione Parkinsoniani del Canavese">
     <meta name="twitter:description" content="Privacy Policy dell'Associazione Parkinsoniani del Canavese ODV ETS - Informativa sul trattamento dei dati personali">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css?v=234">
-    <script src="js/main.js?v=234" defer></script>
-    <link rel="icon" type="image/png" href="images/logo.png">
+<script src="js/main.js?v=235" defer></script>
+    <link rel="preload" href="css/fonts/open-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="css/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/style.css?v=235" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/vendor/fontawesome.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="css/fonts.css">
+        <link rel="stylesheet" href="css/style.css?v=235">
+        <link rel="stylesheet" href="css/vendor/fontawesome.min.css">
+    </noscript>
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="images/favicon-32.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="canonical" href="https://parkinsoncanavese.com/privacy-policy.html">
+    <meta property="og:url" content="https://parkinsoncanavese.com/privacy-policy.html">
+    <meta property="og:image" content="https://parkinsoncanavese.com/images/logo.png">
+    <meta property="og:image:alt" content="Logo dell'Associazione Parkinsoniani del Canavese">
+    <meta name="twitter:image" content="https://parkinsoncanavese.com/images/logo.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "NGO",
+      "@id": "https://parkinsoncanavese.com/#organization",
+      "name": "Associazione Parkinsoniani del Canavese ODV ETS",
+      "alternateName": "Parkinson Canavese",
+      "url": "https://parkinsoncanavese.com/",
+      "logo": "https://parkinsoncanavese.com/images/logo.png",
+      "email": "assoparkinsoncanavese@virgilio.it",
+      "telephone": "+393793258612",
+      "taxID": "92518680019",
+      "identifier": "92518680019",
+      "foundingDate": "2013-06-20",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Piazzale Pietro Nenni 1",
+        "postalCode": "10081",
+        "addressLocality": "Castellamonte",
+        "addressRegion": "TO",
+        "addressCountry": "IT"
+      },
+      "areaServed": "Canavese",
+      "sameAs": [
+        "https://www.facebook.com/AssociazioneParkinsonianiDelCanaveseODV",
+        "https://www.instagram.com/assoparkcanavese"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://parkinsoncanavese.com/privacy-policy.html#webpage",
+      "url": "https://parkinsoncanavese.com/privacy-policy.html",
+      "name": "Privacy Policy - Associazione Parkinsoniani del Canavese",
+      "description": "Privacy Policy dell'Associazione Parkinsoniani del Canavese ODV ETS - Informativa sul trattamento dei dati personali",
+      "inLanguage": "it-IT",
+      "isPartOf": {
+        "@id": "https://parkinsoncanavese.com/#organization"
+      },
+      "about": {
+        "@id": "https://parkinsoncanavese.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://parkinsoncanavese.com/#organization"
+      }
+    }
+  ]
+}
+    </script>
 </head>
 <body class="page-legal">
+    <a class="skip-link" href="#contenuto">Vai al contenuto</a>
     <header class="header header-over-hero">
         <div class="header-glass">
             <nav class="nav-container" aria-label="Navigazione principale">
                 <div class="header-brand">
-                    <a href="index.html" class="logo" aria-label="Home - Associazione Parkinson Canavese">
-                        <img src="images/logo.png" alt="" class="logo-img" width="48" height="48">
+                    <a href="index.html" class="logo">
+                        <picture><source srcset="images/logo-mark.webp" type="image/webp"><img src="images/logo-mark.png" alt="" class="logo-img" width="48" height="48" decoding="async"></picture>
                         <span class="logo-text">
                             <span class="logo-title">Parkinson Canavese</span>
                             <span class="logo-subtitle">Insieme, con solidarietà</span>
@@ -60,7 +122,7 @@
         </div>
     </header>
 
-    <main>
+    <main id="contenuto">
         <section class="hero hero-page" aria-labelledby="privacy-heading">
             <div class="hero-bg-accent" aria-hidden="true"></div>
             <div class="hero-inner container hero-inner--center">
@@ -112,7 +174,7 @@
                         <li><strong>Dati identificativi:</strong> nome, cognome, codice fiscale</li>
                         <li><strong>Dati di contatto:</strong> indirizzo email, numero di telefono, indirizzo postale</li>
                         <li><strong>Dati relativi alla salute:</strong> solo se strettamente necessari per l'organizzazione delle attività specifiche</li>
-                        <li><strong>Dati tecnici di navigazione:</strong> eventuali dati trasmessi ai servizi di terze parti usati dal sito (font, icone, mappe), come descritto nella Cookie Policy. Non utilizziamo strumenti di analytics proprietari</li>
+                        <li><strong>Dati tecnici di navigazione:</strong> font e icone sono file di questo sito. Google Maps, descritto nella Cookie Policy, viene caricato solo se si attiva la mappa. Non utilizziamo strumenti di analytics</li>
                     </ul>
                 </div>
 
@@ -175,7 +237,7 @@
                 <div class="content-block">
                     <h2>12. Modifiche alla Privacy Policy</h2>
                     <p>La presente Privacy Policy può essere aggiornata nel tempo. Le modifiche saranno pubblicate su questa pagina con data di ultimo aggiornamento.</p>
-                    <p><strong>Ultimo aggiornamento:</strong> Ottobre 2026</p>
+                    <p><strong>Ultimo aggiornamento:</strong> Dicembre 2026</p>
                 </div>
 
                 <div class="content-block">
@@ -228,8 +290,8 @@
         <div class="footer-main">
             <div class="container footer-grid">
                 <div class="footer-col footer-brand">
-                    <a href="index.html" class="footer-logo-link" aria-label="Home - Associazione Parkinson Canavese">
-                        <img src="images/logo.png" alt="" class="footer-logo" width="52" height="52">
+                    <a href="index.html" class="footer-logo-link">
+                        <picture><source srcset="images/logo-mark.webp" type="image/webp"><img src="images/logo-mark.png" alt="" class="footer-logo" width="52" height="52" decoding="async"></picture>
                         <span class="footer-logo-text">
                             <span class="footer-logo-title">Parkinson Canavese</span>
                             <span class="footer-logo-subtitle">Insieme, con solidarietà</span>

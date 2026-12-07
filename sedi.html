@@ -12,21 +12,83 @@
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Le Nostre Sedi - Associazione Parkinsoniani del Canavese">
     <meta name="twitter:description" content="Scopri le tre sedi dell'Associazione Parkinsoniani del Canavese: Castellamonte (sede legale), Banchette d'Ivrea e San Maurizio Canavese.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css?v=234">
-    <script src="js/main.js?v=234" defer></script>
-    <link rel="icon" type="image/png" href="images/logo.png">
+<script src="js/main.js?v=235" defer></script>
+    <link rel="preload" href="css/fonts/open-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="css/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/style.css?v=235" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/vendor/fontawesome.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="css/fonts.css">
+        <link rel="stylesheet" href="css/style.css?v=235">
+        <link rel="stylesheet" href="css/vendor/fontawesome.min.css">
+    </noscript>
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="images/favicon-32.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="canonical" href="https://parkinsoncanavese.com/sedi.html">
+    <meta property="og:url" content="https://parkinsoncanavese.com/sedi.html">
+    <meta property="og:image" content="https://parkinsoncanavese.com/images/logo.png">
+    <meta property="og:image:alt" content="Logo dell'Associazione Parkinsoniani del Canavese">
+    <meta name="twitter:image" content="https://parkinsoncanavese.com/images/logo.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "NGO",
+      "@id": "https://parkinsoncanavese.com/#organization",
+      "name": "Associazione Parkinsoniani del Canavese ODV ETS",
+      "alternateName": "Parkinson Canavese",
+      "url": "https://parkinsoncanavese.com/",
+      "logo": "https://parkinsoncanavese.com/images/logo.png",
+      "email": "assoparkinsoncanavese@virgilio.it",
+      "telephone": "+393793258612",
+      "taxID": "92518680019",
+      "identifier": "92518680019",
+      "foundingDate": "2013-06-20",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Piazzale Pietro Nenni 1",
+        "postalCode": "10081",
+        "addressLocality": "Castellamonte",
+        "addressRegion": "TO",
+        "addressCountry": "IT"
+      },
+      "areaServed": "Canavese",
+      "sameAs": [
+        "https://www.facebook.com/AssociazioneParkinsonianiDelCanaveseODV",
+        "https://www.instagram.com/assoparkcanavese"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://parkinsoncanavese.com/sedi.html#webpage",
+      "url": "https://parkinsoncanavese.com/sedi.html",
+      "name": "Le Nostre Sedi - Associazione Parkinsoniani del Canavese",
+      "description": "Scopri le tre sedi dell'Associazione Parkinsoniani del Canavese: Castellamonte (sede legale), Banchette d'Ivrea e San Maurizio Canavese.",
+      "inLanguage": "it-IT",
+      "isPartOf": {
+        "@id": "https://parkinsoncanavese.com/#organization"
+      },
+      "about": {
+        "@id": "https://parkinsoncanavese.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://parkinsoncanavese.com/#organization"
+      }
+    }
+  ]
+}
+    </script>
 </head>
 <body class="page-sedi">
+    <a class="skip-link" href="#contenuto">Vai al contenuto</a>
     <header class="header header-over-hero">
         <div class="header-glass">
             <nav class="nav-container" aria-label="Navigazione principale">
                 <div class="header-brand">
-                    <a href="index.html" class="logo" aria-label="Home - Associazione Parkinson Canavese">
-                        <img src="images/logo.png" alt="" class="logo-img" width="48" height="48">
+                    <a href="index.html" class="logo">
+                        <picture><source srcset="images/logo-mark.webp" type="image/webp"><img src="images/logo-mark.png" alt="" class="logo-img" width="48" height="48" decoding="async"></picture>
                         <span class="logo-text">
                             <span class="logo-title">Parkinson Canavese</span>
                             <span class="logo-subtitle">Insieme, con solidarietà</span>
@@ -60,7 +122,7 @@
         </div>
     </header>
 
-    <main>
+    <main id="contenuto">
         <section class="hero hero-page" aria-labelledby="sedi-page-heading">
             <div class="hero-bg-accent" aria-hidden="true"></div>
             <div class="hero-inner container hero-inner--center">
@@ -78,7 +140,7 @@
                     <article class="sedi-showcase-card">
                         <a href="sedi/castellamonte.html" class="sedi-showcase-link">
                             <div class="sedi-showcase-media">
-                                <img src="images/new-images/img15.jpg" alt="Sede di Castellamonte" width="400" height="280" loading="lazy">
+                                <picture><source srcset="images/new-images/img15.webp" type="image/webp"><img src="images/new-images/img15.jpg" alt="Sede di Castellamonte" width="400" height="280" loading="lazy" decoding="async"></picture>
                                 <span class="sedi-showcase-badge">Sede Legale</span>
                             </div>
                             <div class="sedi-showcase-body">
@@ -96,7 +158,7 @@
                     <article class="sedi-showcase-card">
                         <a href="sedi/banchette.html" class="sedi-showcase-link">
                             <div class="sedi-showcase-media">
-                                <img src="images/P7240367SITO.jpg" alt="Sede di Banchette d'Ivrea" width="400" height="280" loading="lazy">
+                                <picture><source srcset="images/P7240367SITO.webp" type="image/webp"><img src="images/P7240367SITO.jpg" alt="Sede di Banchette d'Ivrea" width="400" height="280" loading="lazy" decoding="async"></picture>
                                 <span class="sedi-showcase-badge sedi-showcase-badge--alt">Canavese orientale</span>
                             </div>
                             <div class="sedi-showcase-body">
@@ -114,7 +176,7 @@
                     <article class="sedi-showcase-card">
                         <a href="sedi/san-maurizio.html" class="sedi-showcase-link">
                             <div class="sedi-showcase-media">
-                                <img src="images/sanmaurizio1.jpg" alt="Sede di San Maurizio Canavese" width="400" height="280" loading="lazy">
+                                <picture><source srcset="images/sanmaurizio1.webp" type="image/webp"><img src="images/sanmaurizio1.jpg" alt="Sede di San Maurizio Canavese" width="400" height="280" loading="lazy" decoding="async"></picture>
                                 <span class="sedi-showcase-badge sedi-showcase-badge--alt">Basso Canavese</span>
                             </div>
                             <div class="sedi-showcase-body">
@@ -138,12 +200,12 @@
                 <h2 class="section-title">Dove Siamo</h2>
                 <p class="section-subtitle">Tre punti nel Canavese per raggiungerci comodamente da ogni zona del territorio.</p>
                 <div class="sede-map-wrap sede-map-wrap--wide">
-                    <button type="button" class="sede-map-overlay" aria-label="Attiva mappa interattiva">
+                    <button type="button" class="sede-map-overlay">
                         <span><i class="fas fa-map-marked-alt" aria-hidden="true"></i> Tocca per usare la mappa</span>
                     </button>
                     <iframe
                         title="Mappa delle sedi nel Canavese"
-                        src="https://maps.google.com/maps?q=Canavese,+Piemonte,+Italia&amp;hl=it&amp;z=10&amp;output=embed"
+                        data-src="https://maps.google.com/maps?q=Canavese,+Piemonte,+Italia&amp;hl=it&amp;z=10&amp;output=embed"
                         loading="lazy"
                         referrerpolicy="no-referrer-when-downgrade"
                         allowfullscreen>
@@ -237,8 +299,8 @@
         <div class="footer-main">
             <div class="container footer-grid">
                 <div class="footer-col footer-brand">
-                    <a href="index.html" class="footer-logo-link" aria-label="Home - Associazione Parkinson Canavese">
-                        <img src="images/logo.png" alt="" class="footer-logo" width="52" height="52">
+                    <a href="index.html" class="footer-logo-link">
+                        <picture><source srcset="images/logo-mark.webp" type="image/webp"><img src="images/logo-mark.png" alt="" class="footer-logo" width="52" height="52" decoding="async"></picture>
                         <span class="footer-logo-text">
                             <span class="footer-logo-title">Parkinson Canavese</span>
                             <span class="footer-logo-subtitle">Insieme, con solidarietà</span>

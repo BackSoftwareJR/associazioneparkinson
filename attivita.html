@@ -12,21 +12,83 @@
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Attività - Associazione Parkinson Canavese">
     <meta name="twitter:description" content="Scopri tutte le attività e i servizi offerti dall'Associazione Parkinson Canavese per i malati di Parkinson e le loro famiglie.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css?v=234">
-    <script src="js/main.js?v=234" defer></script>
-    <link rel="icon" type="image/png" href="images/logo.png">
+<script src="js/main.js?v=235" defer></script>
+    <link rel="preload" href="css/fonts/open-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="css/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/style.css?v=235" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/vendor/fontawesome.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="css/fonts.css">
+        <link rel="stylesheet" href="css/style.css?v=235">
+        <link rel="stylesheet" href="css/vendor/fontawesome.min.css">
+    </noscript>
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="images/favicon-32.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="canonical" href="https://parkinsoncanavese.com/attivita.html">
+    <meta property="og:url" content="https://parkinsoncanavese.com/attivita.html">
+    <meta property="og:image" content="https://parkinsoncanavese.com/images/logo.png">
+    <meta property="og:image:alt" content="Logo dell'Associazione Parkinsoniani del Canavese">
+    <meta name="twitter:image" content="https://parkinsoncanavese.com/images/logo.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "NGO",
+      "@id": "https://parkinsoncanavese.com/#organization",
+      "name": "Associazione Parkinsoniani del Canavese ODV ETS",
+      "alternateName": "Parkinson Canavese",
+      "url": "https://parkinsoncanavese.com/",
+      "logo": "https://parkinsoncanavese.com/images/logo.png",
+      "email": "assoparkinsoncanavese@virgilio.it",
+      "telephone": "+393793258612",
+      "taxID": "92518680019",
+      "identifier": "92518680019",
+      "foundingDate": "2013-06-20",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Piazzale Pietro Nenni 1",
+        "postalCode": "10081",
+        "addressLocality": "Castellamonte",
+        "addressRegion": "TO",
+        "addressCountry": "IT"
+      },
+      "areaServed": "Canavese",
+      "sameAs": [
+        "https://www.facebook.com/AssociazioneParkinsonianiDelCanaveseODV",
+        "https://www.instagram.com/assoparkcanavese"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://parkinsoncanavese.com/attivita.html#webpage",
+      "url": "https://parkinsoncanavese.com/attivita.html",
+      "name": "Attività - Associazione Parkinson Canavese",
+      "description": "Scopri tutte le attività e i servizi offerti dall'Associazione Parkinson Canavese per i malati di Parkinson e le loro famiglie.",
+      "inLanguage": "it-IT",
+      "isPartOf": {
+        "@id": "https://parkinsoncanavese.com/#organization"
+      },
+      "about": {
+        "@id": "https://parkinsoncanavese.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://parkinsoncanavese.com/#organization"
+      }
+    }
+  ]
+}
+    </script>
 </head>
 <body class="page-activities">
+    <a class="skip-link" href="#contenuto">Vai al contenuto</a>
     <header class="header header-over-hero">
         <div class="header-glass">
             <nav class="nav-container" aria-label="Navigazione principale">
                 <div class="header-brand">
-                    <a href="index.html" class="logo" aria-label="Home - Associazione Parkinson Canavese">
-                        <img src="images/logo.png" alt="" class="logo-img" width="48" height="48">
+                    <a href="index.html" class="logo">
+                        <picture><source srcset="images/logo-mark.webp" type="image/webp"><img src="images/logo-mark.png" alt="" class="logo-img" width="48" height="48" decoding="async"></picture>
                         <span class="logo-text">
                             <span class="logo-title">Parkinson Canavese</span>
                             <span class="logo-subtitle">Insieme, con solidarietà</span>
@@ -60,7 +122,7 @@
         </div>
     </header>
 
-    <main>
+    <main id="contenuto">
         <!-- Hero -->
         <section class="hero hero-activities" aria-labelledby="attivita-heading">
             <div class="hero-bg-accent" aria-hidden="true"></div>
@@ -92,7 +154,7 @@
 
                 <div class="about-hero-aside">
                     <figure class="hero-visual about-hero-visual act-hero-visual">
-                        <img class="hero-image-photo" src="images/new-images/img9.jpg" alt="Partecipanti durante un'attività di gruppo dell'associazione" width="640" height="480" loading="eager">
+                        <picture><source srcset="images/new-images/img9.webp" type="image/webp"><img class="hero-image-photo" src="images/new-images/img9.jpg" alt="Partecipanti durante un'attività di gruppo dell'associazione" width="640" height="480" loading="eager" fetchpriority="high"></picture>
                         <figcaption class="hero-image-caption">Insieme, ogni giorno</figcaption>
                     </figure>
                     <div class="about-hero-stats act-hero-stats" aria-label="Numeri delle attività">
@@ -180,7 +242,7 @@
                 <div class="act-feature-grid">
                     <article class="act-feature-card reveal" data-reveal id="ginnastica">
                         <div class="act-feature-media">
-                            <img src="images/new-images/img20.jpg" alt="Sessione di ginnastica dolce in gruppo" width="480" height="320" loading="lazy">
+                            <picture><source srcset="images/new-images/img20.webp" type="image/webp"><img src="images/new-images/img20.jpg" alt="Sessione di ginnastica dolce in gruppo" width="480" height="320" loading="lazy" decoding="async"></picture>
                             <span class="act-feature-badge"><i class="fas fa-walking" aria-hidden="true"></i> Ginnastica</span>
                         </div>
                         <div class="act-feature-body">
@@ -196,7 +258,7 @@
 
                     <article class="act-feature-card act-feature-card--reverse reveal" data-reveal data-reveal-delay="1" id="palestra">
                         <div class="act-feature-media">
-                            <img src="images/palestra-1.jpg" alt="Palestra riabilitativa con macchinari a movimento assistito" width="480" height="320" loading="lazy">
+                            <picture><source srcset="images/palestra-1.webp" type="image/webp"><img src="images/palestra-1.jpg" alt="Palestra riabilitativa con macchinari a movimento assistito" width="480" height="320" loading="lazy" decoding="async"></picture>
                             <span class="act-feature-badge"><i class="fas fa-dumbbell" aria-hidden="true"></i> Palestra</span>
                         </div>
                         <div class="act-feature-body">
@@ -212,7 +274,7 @@
 
                     <article class="act-feature-card reveal" data-reveal data-reveal-delay="2" id="passeggiate">
                         <div class="act-feature-media">
-                            <img src="images/passeg.jpeg" alt="Passeggiate di gruppo nella natura canavesana" width="480" height="320" loading="lazy">
+                            <picture><source srcset="images/passeg.webp" type="image/webp"><img src="images/passeg.jpeg" alt="Passeggiate di gruppo nella natura canavesana" width="480" height="320" loading="lazy" decoding="async"></picture>
                             <span class="act-feature-badge"><i class="fas fa-hiking" aria-hidden="true"></i> Natura</span>
                         </div>
                         <div class="act-feature-body">
@@ -234,7 +296,7 @@
             <div class="container">
                 <div class="act-spotlight reveal" data-reveal>
                     <figure class="act-spotlight-visual about-parallax-wrap">
-                        <img src="images/canti e merenda a S.Stefano di Candia.jpg" alt="Gruppo durante una sessione di Yoga della Risata" width="560" height="420" loading="lazy" class="about-parallax-img">
+                        <picture><source srcset="images/new-images/img19.webp" type="image/webp"><img src="images/new-images/img19.jpg" alt="Gruppo durante una sessione di Yoga della Risata" width="560" height="420" loading="lazy" class="about-parallax-img" decoding="async"></picture>
                         <figcaption class="act-spotlight-caption"><i class="fas fa-smile" aria-hidden="true"></i> Il sorriso che cura</figcaption>
                     </figure>
                     <div class="act-spotlight-content">
@@ -264,7 +326,7 @@
                 <div class="act-cards-grid">
                     <article class="act-card reveal" data-reveal>
                         <div class="act-card-media">
-                            <img src="images/conferenza.jpg" alt="Laboratorio di stimolazione cognitiva" width="400" height="260" loading="lazy">
+                            <picture><source srcset="images/conferenza.webp" type="image/webp"><img src="images/conferenza.jpg" alt="Laboratorio di stimolazione cognitiva" width="400" height="260" loading="lazy" decoding="async"></picture>
                             <span class="act-card-icon" aria-hidden="true"><i class="fas fa-puzzle-piece"></i></span>
                         </div>
                         <div class="act-card-body">
@@ -280,7 +342,7 @@
 
                     <article class="act-card reveal" data-reveal data-reveal-delay="1">
                         <div class="act-card-media">
-                            <img src="images/new-images/img17.jpg" alt="Sessione di musicoterapia e canto di gruppo" width="400" height="260" loading="lazy">
+                            <picture><source srcset="images/new-images/img17.webp" type="image/webp"><img src="images/new-images/img17.jpg" alt="Sessione di musicoterapia e canto di gruppo" width="400" height="260" loading="lazy" decoding="async"></picture>
                             <span class="act-card-icon" aria-hidden="true"><i class="fas fa-music"></i></span>
                         </div>
                         <div class="act-card-body">
@@ -296,7 +358,7 @@
 
                     <article class="act-card reveal" data-reveal data-reveal-delay="2">
                         <div class="act-card-media">
-                            <img src="images/new-images/img14.jpg" alt="Laboratorio manuale creativo" width="400" height="260" loading="lazy">
+                            <picture><source srcset="images/new-images/img14.webp" type="image/webp"><img src="images/new-images/img14.jpg" alt="Laboratorio manuale creativo" width="400" height="260" loading="lazy" decoding="async"></picture>
                             <span class="act-card-icon" aria-hidden="true"><i class="fas fa-palette"></i></span>
                         </div>
                         <div class="act-card-body">
@@ -324,9 +386,9 @@
 
                 <div class="act-support-layout">
                     <figure class="act-support-visual reveal" data-reveal>
-                        <img src="images/new-images/img19.jpg" alt="Incontro di auto-mutuo aiuto tra i membri dell'associazione" width="520" height="400" loading="lazy">
+                        <picture><source srcset="images/new-images/img19.webp" type="image/webp"><img src="images/new-images/img19.jpg" alt="Incontro di auto-mutuo aiuto tra i membri dell'associazione" width="520" height="400" loading="lazy" decoding="async"></picture>
                         <div class="act-support-visual-accent" aria-hidden="true">
-                            <img src="images/new-images/img10.jpg" alt="" width="160" height="160" loading="lazy">
+                            <picture><source srcset="images/conferenza.webp" type="image/webp"><img src="images/conferenza.jpg" alt="" width="160" height="160" loading="lazy" decoding="async"></picture>
                         </div>
                     </figure>
 
@@ -369,7 +431,7 @@
             <div class="container">
                 <div class="act-spotlight act-spotlight--reverse reveal" data-reveal>
                     <figure class="act-spotlight-visual">
-                        <img src="images/sbr1.jpg" alt="Incontro informativo sull'alimentazione" width="560" height="420" loading="lazy">
+                        <picture><source srcset="images/sbr1.webp" type="image/webp"><img src="images/sbr1.jpg" alt="Incontro informativo sull'alimentazione" width="560" height="420" loading="lazy" decoding="async"></picture>
                         <figcaption class="act-spotlight-caption"><i class="fas fa-apple-alt" aria-hidden="true"></i> Alimentazione consapevole</figcaption>
                     </figure>
                     <div class="act-spotlight-content">
@@ -398,7 +460,7 @@
                 <div class="act-services-grid">
                     <article class="act-service-card reveal" data-reveal>
                         <div class="act-service-media">
-                            <img src="images/P7240367SITO.jpg" alt="Servizio trasporti con autovetture attrezzate" width="320" height="200" loading="lazy">
+                            <picture><source srcset="images/P7240367SITO.webp" type="image/webp"><img src="images/P7240367SITO.jpg" alt="Servizio trasporti con autovetture attrezzate" width="320" height="200" loading="lazy" decoding="async"></picture>
                         </div>
                         <div class="act-service-body">
                             <span class="act-service-icon" aria-hidden="true"><i class="fas fa-bus"></i></span>
@@ -408,7 +470,7 @@
                     </article>
                     <article class="act-service-card reveal" data-reveal data-reveal-delay="1">
                         <div class="act-service-media">
-                            <img src="images/sanmaurizio2.jpg" alt="Supporto ai caregiver dell'associazione" width="320" height="200" loading="lazy">
+                            <picture><source srcset="images/sanmaurizio2.webp" type="image/webp"><img src="images/sanmaurizio2.jpg" alt="Supporto ai caregiver dell'associazione" width="320" height="200" loading="lazy" decoding="async"></picture>
                         </div>
                         <div class="act-service-body">
                             <span class="act-service-icon" aria-hidden="true"><i class="fas fa-home"></i></span>
@@ -418,7 +480,7 @@
                     </article>
                     <article class="act-service-card reveal" data-reveal data-reveal-delay="2">
                         <div class="act-service-media">
-                            <img src="images/new-images/img9.jpg" alt="Assistenza domiciliare per le famiglie" width="320" height="200" loading="lazy">
+                            <picture><source srcset="images/new-images/img9.webp" type="image/webp"><img src="images/new-images/img9.jpg" alt="Assistenza domiciliare per le famiglie" width="320" height="200" loading="lazy" decoding="async"></picture>
                         </div>
                         <div class="act-service-body">
                             <span class="act-service-icon" aria-hidden="true"><i class="fas fa-calendar-check"></i></span>
@@ -428,7 +490,7 @@
                     </article>
                     <article class="act-service-card reveal" data-reveal data-reveal-delay="3">
                         <div class="act-service-media">
-                            <img src="images/conferenza.jpg" alt="Percorso formativo per caregiver" width="320" height="200" loading="lazy">
+                            <picture><source srcset="images/conferenza.webp" type="image/webp"><img src="images/conferenza.jpg" alt="Percorso formativo per caregiver" width="320" height="200" loading="lazy" decoding="async"></picture>
                         </div>
                         <div class="act-service-body">
                             <span class="act-service-icon" aria-hidden="true"><i class="fas fa-graduation-cap"></i></span>
@@ -450,11 +512,10 @@
                 </header>
             </div>
             <div class="act-gallery-track reveal" data-reveal>
-                <figure class="act-gallery-item"><img src="images/new-images/img12.jpg" alt="Attività di gruppo in sede" width="320" height="240" loading="lazy"></figure>
-                <figure class="act-gallery-item"><img src="images/new-images/img15.jpg" alt="Momento di condivisione tra i partecipanti" width="320" height="240" loading="lazy"></figure>
-                <figure class="act-gallery-item"><img src="images/new-images/img18.jpg" alt="Incontro formativo dell'associazione" width="320" height="240" loading="lazy"></figure>
-                <figure class="act-gallery-item"><img src="images/sanmaurizio1.jpg" alt="Sede di San Maurizio Canavese" width="320" height="240" loading="lazy"></figure>
-                <figure class="act-gallery-item"><img src="images/new-images/img10.jpg" alt="Partecipanti durante un laboratorio" width="320" height="240" loading="lazy"></figure>
+                <figure class="act-gallery-item"><picture><source srcset="images/new-images/img12.webp" type="image/webp"><img src="images/new-images/img12.jpg" alt="Attività di gruppo in sede" width="320" height="240" loading="lazy" decoding="async"></picture></figure>
+                <figure class="act-gallery-item"><picture><source srcset="images/new-images/img15.webp" type="image/webp"><img src="images/new-images/img15.jpg" alt="Momento di condivisione tra i partecipanti" width="320" height="240" loading="lazy" decoding="async"></picture></figure>
+                <figure class="act-gallery-item"><picture><source srcset="images/sanmaurizio1.webp" type="image/webp"><img src="images/sanmaurizio1.jpg" alt="Sede di San Maurizio Canavese" width="320" height="240" loading="lazy" decoding="async"></picture></figure>
+                <figure class="act-gallery-item"><picture><source srcset="images/conferenza.webp" type="image/webp"><img src="images/conferenza.jpg" alt="Partecipanti durante un laboratorio" width="320" height="240" loading="lazy" decoding="async"></picture></figure>
             </div>
         </section>
 
@@ -464,7 +525,7 @@
                 <div class="act-participate-panel reveal" data-reveal>
                     <div class="act-participate-layout">
                         <figure class="act-participate-visual">
-                            <img src="images/new-images/img19.jpg" alt="Gruppo di partecipanti durante un incontro dell'associazione" width="520" height="400" loading="lazy">
+                            <picture><source srcset="images/new-images/img19.webp" type="image/webp"><img src="images/new-images/img19.jpg" alt="Gruppo di partecipanti durante un incontro dell'associazione" width="520" height="400" loading="lazy" decoding="async"></picture>
                             <figcaption class="act-participate-caption"><i class="fas fa-heart" aria-hidden="true"></i> Insieme si cresce</figcaption>
                             <ul class="act-participate-badges" aria-label="Vantaggi">
                                 <li><i class="fas fa-gift" aria-hidden="true"></i> Gratis per associati</li>
@@ -585,8 +646,8 @@
         <div class="footer-main">
             <div class="container footer-grid">
                 <div class="footer-col footer-brand">
-                    <a href="index.html" class="footer-logo-link" aria-label="Home - Associazione Parkinson Canavese">
-                        <img src="images/logo.png" alt="" class="footer-logo" width="52" height="52">
+                    <a href="index.html" class="footer-logo-link">
+                        <picture><source srcset="images/logo-mark.webp" type="image/webp"><img src="images/logo-mark.png" alt="" class="footer-logo" width="52" height="52" decoding="async"></picture>
                         <span class="footer-logo-text">
                             <span class="footer-logo-title">Parkinson Canavese</span>
                             <span class="footer-logo-subtitle">Insieme, con solidarietà</span>

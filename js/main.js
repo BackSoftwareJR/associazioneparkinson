@@ -1,4 +1,11 @@
 document.addEventListener('DOMContentLoaded', function() {
+    function elementFromHash(href) {
+        if (!href || href.charAt(0) !== '#') return null;
+        var id = href.slice(1);
+        try { id = decodeURIComponent(id); } catch (err) { return null; }
+        return document.getElementById(id);
+    }
+
     const header = document.querySelector('.header');
     const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
     const navWrapper = document.querySelector('.nav-wrapper');
@@ -489,7 +496,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const nav = document.querySelector('.about-anchor-nav');
             const links = Array.from(document.querySelectorAll('.about-anchor-link'));
             const sections = links
-                .map(link => document.querySelector(link.getAttribute('href')))
+                .map(link => elementFromHash(link.getAttribute('href')))
                 .filter(Boolean);
 
             if (!links.length || !sections.length) return;
@@ -499,7 +506,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     const href = link.getAttribute('href');
                     if (!href || !href.startsWith('#')) return;
 
-                    const target = document.querySelector(href);
+                    const target = elementFromHash(href);
                     if (!target) return;
 
                     event.preventDefault();
@@ -568,7 +575,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
             const links = Array.from(nav.querySelectorAll('.about-anchor-link'));
             const sections = links
-                .map(link => document.querySelector(link.getAttribute('href')))
+                .map(link => elementFromHash(link.getAttribute('href')))
                 .filter(Boolean);
 
             if (!links.length || !sections.length) return;
@@ -578,7 +585,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     const href = link.getAttribute('href');
                     if (!href || !href.startsWith('#')) return;
 
-                    const target = document.querySelector(href);
+                    const target = elementFromHash(href);
                     if (!target) return;
 
                     event.preventDefault();
@@ -710,7 +717,7 @@ document.addEventListener('DOMContentLoaded', function() {
         var sections = links
             .map(function(link) {
                 var href = link.getAttribute('href');
-                return href && href.charAt(0) === '#' ? document.querySelector(href) : null;
+                return elementFromHash(href);
             })
             .filter(Boolean);
 
@@ -721,7 +728,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 var href = link.getAttribute('href');
                 if (!href || href.charAt(0) !== '#') return;
 
-                var target = document.querySelector(href);
+                var target = elementFromHash(href);
                 if (!target) return;
 
                 event.preventDefault();
@@ -874,6 +881,10 @@ document.addEventListener('DOMContentLoaded', function() {
 
             overlay.addEventListener('click', function() {
                 map.classList.add('is-active');
+                var frame = map.querySelector('iframe');
+                if (frame && frame.dataset.src && !frame.getAttribute('src')) {
+                    frame.setAttribute('src', frame.dataset.src);
+                }
             });
         });
     }
@@ -956,4 +967,44 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     initContactForm();
+
+    function initLightbox() {
+        var links = document.querySelectorAll('a.news-poster-link');
+        if (!links.length) return;
+
+        var dialog = document.createElement('dialog');
+        dialog.className = 'lightbox';
+        dialog.innerHTML = '<button type="button" class="lightbox-close">Chiudi</button>';
+        document.body.appendChild(dialog);
+        var closeBtn = dialog.querySelector('.lightbox-close');
+
+        function close() {
+            if (dialog.open && typeof dialog.close === 'function') dialog.close();
+        }
+
+        closeBtn.addEventListener('click', close);
+        dialog.addEventListener('click', function(event) {
+            if (event.target === dialog) close();
+        });
+
+        links.forEach(function(link) {
+            link.addEventListener('click', function(event) {
+                var href = link.getAttribute('href');
+                if (!href || typeof dialog.showModal !== 'function') return;
+                event.preventDefault();
+                var source = link.querySelector('img');
+                var img = dialog.querySelector('img');
+                if (!img) {
+                    img = document.createElement('img');
+                    dialog.appendChild(img);
+                }
+                img.src = href;
+                img.alt = source ? (source.getAttribute('alt') || '') : '';
+                dialog.showModal();
+                closeBtn.focus();
+            });
+        });
+    }
+
+    initLightbox();
 });
