@@ -24,4 +24,12 @@ jobs:
             **/.git*
             **/.git*/**
             **/node_modules/**
-            .github/
+            .github/**
+            .cursorrules
+            .system_context.md
+            .gitignore
+            .env
+            README.md
+            indicazioni.txt
+            package.json
+            package-lock.json

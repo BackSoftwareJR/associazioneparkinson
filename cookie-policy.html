@@ -12,21 +12,83 @@
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Cookie Policy - Associazione Parkinsoniani del Canavese">
     <meta name="twitter:description" content="Cookie Policy dell'Associazione Parkinsoniani del Canavese ODV ETS - Informativa sui cookie utilizzati dal sito web">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css?v=234">
-    <script src="js/main.js?v=234" defer></script>
-    <link rel="icon" type="image/png" href="images/logo.png">
+<script src="js/main.js?v=236" defer></script>
+    <link rel="preload" href="css/fonts/open-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="css/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/style.css?v=236" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/vendor/fontawesome.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="css/fonts.css">
+        <link rel="stylesheet" href="css/style.css?v=236">
+        <link rel="stylesheet" href="css/vendor/fontawesome.min.css">
+    </noscript>
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="images/favicon-32.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="canonical" href="https://parkinsoncanavese.com/cookie-policy.html">
+    <meta property="og:url" content="https://parkinsoncanavese.com/cookie-policy.html">
+    <meta property="og:image" content="https://parkinsoncanavese.com/images/logo.png">
+    <meta property="og:image:alt" content="Logo dell'Associazione Parkinsoniani del Canavese">
+    <meta name="twitter:image" content="https://parkinsoncanavese.com/images/logo.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "NGO",
+      "@id": "https://parkinsoncanavese.com/#organization",
+      "name": "Associazione Parkinsoniani del Canavese ODV ETS",
+      "alternateName": "Parkinson Canavese",
+      "url": "https://parkinsoncanavese.com/",
+      "logo": "https://parkinsoncanavese.com/images/logo.png",
+      "email": "assoparkinsoncanavese@virgilio.it",
+      "telephone": "+393793258612",
+      "taxID": "92518680019",
+      "identifier": "92518680019",
+      "foundingDate": "2013-06-20",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Piazzale Pietro Nenni 1",
+        "postalCode": "10081",
+        "addressLocality": "Castellamonte",
+        "addressRegion": "TO",
+        "addressCountry": "IT"
+      },
+      "areaServed": "Canavese",
+      "sameAs": [
+        "https://www.facebook.com/AssociazioneParkinsonianiDelCanaveseODV",
+        "https://www.instagram.com/assoparkcanavese"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://parkinsoncanavese.com/cookie-policy.html#webpage",
+      "url": "https://parkinsoncanavese.com/cookie-policy.html",
+      "name": "Cookie Policy - Associazione Parkinsoniani del Canavese",
+      "description": "Cookie Policy dell'Associazione Parkinsoniani del Canavese ODV ETS - Informativa sui cookie utilizzati dal sito web",
+      "inLanguage": "it-IT",
+      "isPartOf": {
+        "@id": "https://parkinsoncanavese.com/#organization"
+      },
+      "about": {
+        "@id": "https://parkinsoncanavese.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://parkinsoncanavese.com/#organization"
+      }
+    }
+  ]
+}
+    </script>
 </head>
 <body class="page-legal">
+    <a class="skip-link" href="#contenuto">Vai al contenuto</a>
     <header class="header header-over-hero">
         <div class="header-glass">
             <nav class="nav-container" aria-label="Navigazione principale">
                 <div class="header-brand">
-                    <a href="index.html" class="logo" aria-label="Home - Associazione Parkinson Canavese">
-                        <img src="images/logo.png" alt="" class="logo-img" width="48" height="48">
+                    <a href="index.html" class="logo">
+                        <picture><source srcset="images/logo-mark.webp" type="image/webp"><img src="images/logo-mark.png" alt="" class="logo-img" width="48" height="48" decoding="async"></picture>
                         <span class="logo-text">
                             <span class="logo-title">Parkinson Canavese</span>
                             <span class="logo-subtitle">Insieme, con solidarietà</span>
@@ -60,7 +122,7 @@
         </div>
     </header>
 
-    <main>
+    <main id="contenuto">
         <section class="hero hero-page" aria-labelledby="cookie-heading">
             <div class="hero-bg-accent" aria-hidden="true"></div>
             <div class="hero-inner container hero-inner--center">
@@ -83,14 +145,14 @@
                     <h2>2. Tipologie di Cookie e Tecnologie Utilizzate</h2>
 
                     <h3>2.1 Cookie propri del sito</h3>
-                    <p>Questo sito è statico e <strong>non imposta cookie propri</strong> (non sono presenti banner di consenso, profilazione o strumenti di analytics installati da noi).</p>
+                    <p>Questo sito è statico e <strong>non imposta cookie propri</strong> di profilazione o di analytics. Non è presente un banner di consenso perché, al caricamento della pagina, non partono script di terze parti: caratteri e icone sono file del sito stesso.</p>
 
                     <h3>2.2 Servizi di terze parti</h3>
-                    <p>Per il corretto funzionamento delle pagine vengono caricati servizi esterni che possono memorizzare dati tecnici sul dispositivo o trasmettere informazioni al rispettivo fornitore:</p>
+                    <p>L'unico contenuto esterno è Google Maps, e solo dopo un gesto esplicito dell'utente:</p>
                     <ul>
-                        <li><strong>Google Fonts:</strong> caricamento dei caratteri tipografici</li>
-                        <li><strong>Font Awesome (CDN Cloudflare):</strong> icone utilizzate nell'interfaccia</li>
-                        <li><strong>Google Maps:</strong> mappe interattive nelle pagine Contatti e Sedi (attivate al tocco/clic)</li>
+                        <li><strong>Caratteri e icone:</strong> font e icone sono ospitati su questo sito. Non c'è alcun collegamento a Google Fonts né a una CDN al caricamento della pagina</li>
+                        <li><strong>Google Maps:</strong> le mappe nelle pagine Contatti e Sedi restano ferme finché non si preme «Tocca per usare la mappa». Solo allora viene caricato l'iframe di Google, che può impostare cookie tecnici del fornitore</li>
+                        <li><strong>Modulo di contatto:</strong> non invia i dati a un server del sito. Apre il programma di posta già compilato. L'invio richiede il consenso al trattamento, con la casella collegata alla Privacy Policy</li>
                     </ul>
                 </div>
 
@@ -107,24 +169,19 @@
                         </thead>
                         <tbody>
                             <tr>
-                                <td>Google Fonts</td>
-                                <td>Visualizzazione dei font del sito</td>
-                                <td>Connessione a server Google al caricamento della pagina</td>
-                            </tr>
-                            <tr>
-                                <td>Font Awesome / Cloudflare CDN</td>
-                                <td>Icone dell'interfaccia</td>
-                                <td>Risorsa esterna caricata da CDN</td>
+                                <td>Font e icone del sito</td>
+                                <td>Testo e icone dell'interfaccia</td>
+                                <td>File locali, nessun cookie di terze parti</td>
                             </tr>
                             <tr>
                                 <td>Google Maps (iframe)</td>
                                 <td>Indicazioni e visualizzazione delle sedi</td>
-                                <td>Presente solo nelle pagine con mappa</td>
+                                <td>Solo dopo il clic su «Tocca per usare la mappa», nelle pagine Contatti e Sedi</td>
                             </tr>
                         </tbody>
                     </table>
 
-                    <p><strong>Nota:</strong> al momento <strong>non utilizziamo Google Analytics</strong> né altri strumenti di misurazione del traffico. Se in futuro verranno attivati cookie analitici o di profilazione, questa informativa sarà aggiornata e, ove richiesto, verrà mostrato un banner di consenso.</p>
+                    <p><strong>Nota:</strong> non utilizziamo Google Analytics né altri strumenti di misurazione del traffico. Se in futuro verranno attivati cookie analitici o di profilazione, questa informativa sarà aggiornata e, ove richiesto, verrà mostrato un banner di consenso prima del loro caricamento.</p>
                 </div>
 
                 <div class="content-block">
@@ -165,23 +222,21 @@
                 <div class="content-block">
                     <h2>5. Disabilitazione dei Cookie</h2>
                     <p>L'utente può disabilitare i cookie in qualsiasi momento attraverso le impostazioni del browser. Tuttavia, la disabilitazione di alcuni cookie tecnici potrebbe impedire il corretto funzionamento del sito web.</p>
-                    <p><strong>Nota:</strong> il blocco dei contenuti di terze parti (font, icone o mappe) può alterare l'aspetto o alcune funzioni del sito, ma non ne impedisce la consultazione dei contenuti testuali.</p>
+                    <p><strong>Nota:</strong> font e icone sono sul nostro server. Bloccare Google Maps impedisce solo la mappa interattiva: indirizzi e indicazioni restano nel testo della pagina.</p>
                 </div>
 
                 <div class="content-block">
                     <h2>6. Cookie di Terze Parti</h2>
-                    <p>Per informazioni dettagliate sul trattamento dei dati da parte dei fornitori esterni, consulta le rispettive policy:</p>
+                    <p>L'unico fornitore esterno che può ricevere dati tecnici è Google, e soltanto se si attiva una mappa:</p>
                     <ul>
-                        <li><strong>Google (Fonts e Maps):</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy di Google</a></li>
-                        <li><strong>Font Awesome:</strong> <a href="https://fontawesome.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy di Font Awesome</a></li>
-                        <li><strong>Cloudflare:</strong> <a href="https://www.cloudflare.com/privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy di Cloudflare</a></li>
+                        <li><strong>Google Maps:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy di Google</a></li>
                     </ul>
                 </div>
 
                 <div class="content-block">
                     <h2>7. Aggiornamenti alla Cookie Policy</h2>
                     <p>La presente Cookie Policy può essere aggiornata nel tempo. Le modifiche saranno pubblicate su questa pagina con data di ultimo aggiornamento.</p>
-                    <p><strong>Ultimo aggiornamento:</strong> Ottobre 2026</p>
+                    <p><strong>Ultimo aggiornamento:</strong> Dicembre 2026</p>
                 </div>
 
                 <div class="content-block">
@@ -234,8 +289,8 @@
         <div class="footer-main">
             <div class="container footer-grid">
                 <div class="footer-col footer-brand">
-                    <a href="index.html" class="footer-logo-link" aria-label="Home - Associazione Parkinson Canavese">
-                        <img src="images/logo.png" alt="" class="footer-logo" width="52" height="52">
+                    <a href="index.html" class="footer-logo-link">
+                        <picture><source srcset="images/logo-mark.webp" type="image/webp"><img src="images/logo-mark.png" alt="" class="footer-logo" width="52" height="52" decoding="async"></picture>
                         <span class="footer-logo-text">
                             <span class="footer-logo-title">Parkinson Canavese</span>
                             <span class="footer-logo-subtitle">Insieme, con solidarietà</span>

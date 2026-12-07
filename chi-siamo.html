@@ -12,21 +12,83 @@
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Chi Siamo - Associazione Parkinson Canavese">
     <meta name="twitter:description" content="Storia e missione dell'Associazione Parkinsoniani del Canavese ODV ETS. Sedi a Castellamonte, Banchette d'Ivrea e San Maurizio Canavese.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css?v=234">
-    <script src="js/main.js?v=234" defer></script>
-    <link rel="icon" type="image/png" href="images/logo.png">
+<script src="js/main.js?v=236" defer></script>
+    <link rel="preload" href="css/fonts/open-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="css/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/style.css?v=236" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="css/vendor/fontawesome.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="css/fonts.css">
+        <link rel="stylesheet" href="css/style.css?v=236">
+        <link rel="stylesheet" href="css/vendor/fontawesome.min.css">
+    </noscript>
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="images/favicon-32.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="canonical" href="https://parkinsoncanavese.com/chi-siamo.html">
+    <meta property="og:url" content="https://parkinsoncanavese.com/chi-siamo.html">
+    <meta property="og:image" content="https://parkinsoncanavese.com/images/logo.png">
+    <meta property="og:image:alt" content="Logo dell'Associazione Parkinsoniani del Canavese">
+    <meta name="twitter:image" content="https://parkinsoncanavese.com/images/logo.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "NGO",
+      "@id": "https://parkinsoncanavese.com/#organization",
+      "name": "Associazione Parkinsoniani del Canavese ODV ETS",
+      "alternateName": "Parkinson Canavese",
+      "url": "https://parkinsoncanavese.com/",
+      "logo": "https://parkinsoncanavese.com/images/logo.png",
+      "email": "assoparkinsoncanavese@virgilio.it",
+      "telephone": "+393793258612",
+      "taxID": "92518680019",
+      "identifier": "92518680019",
+      "foundingDate": "2013-06-20",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Piazzale Pietro Nenni 1",
+        "postalCode": "10081",
+        "addressLocality": "Castellamonte",
+        "addressRegion": "TO",
+        "addressCountry": "IT"
+      },
+      "areaServed": "Canavese",
+      "sameAs": [
+        "https://www.facebook.com/AssociazioneParkinsonianiDelCanaveseODV",
+        "https://www.instagram.com/assoparkcanavese"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://parkinsoncanavese.com/chi-siamo.html#webpage",
+      "url": "https://parkinsoncanavese.com/chi-siamo.html",
+      "name": "Chi Siamo - Associazione Parkinson Canavese",
+      "description": "Storia e missione dell'Associazione Parkinsoniani del Canavese ODV ETS. Sedi a Castellamonte, Banchette d'Ivrea e San Maurizio Canavese.",
+      "inLanguage": "it-IT",
+      "isPartOf": {
+        "@id": "https://parkinsoncanavese.com/#organization"
+      },
+      "about": {
+        "@id": "https://parkinsoncanavese.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://parkinsoncanavese.com/#organization"
+      }
+    }
+  ]
+}
+    </script>
 </head>
 <body class="page-about">
+    <a class="skip-link" href="#contenuto">Vai al contenuto</a>
     <header class="header header-over-hero">
         <div class="header-glass">
             <nav class="nav-container" aria-label="Navigazione principale">
                 <div class="header-brand">
-                    <a href="index.html" class="logo" aria-label="Home - Associazione Parkinson Canavese">
-                        <img src="images/logo.png" alt="" class="logo-img" width="48" height="48">
+                    <a href="index.html" class="logo">
+                        <picture><source srcset="images/logo-mark.webp" type="image/webp"><img src="images/logo-mark.png" alt="" class="logo-img" width="48" height="48" decoding="async"></picture>
                         <span class="logo-text">
                             <span class="logo-title">Parkinson Canavese</span>
                             <span class="logo-subtitle">Insieme, con solidarietà</span>
@@ -60,7 +122,7 @@
         </div>
     </header>
 
-    <main>
+    <main id="contenuto">
         <!-- Hero Section -->
         <section class="hero hero-about" aria-labelledby="about-hero-heading">
             <div class="hero-bg-accent" aria-hidden="true"></div>
@@ -92,7 +154,7 @@
 
                 <div class="about-hero-aside">
                     <figure class="hero-visual about-hero-visual">
-                        <img class="hero-image-photo" src="images/conferenza.jpg" alt="Conferenza dell'Associazione Parkinsoniani del Canavese" width="640" height="480" loading="eager">
+                        <picture><source srcset="images/conferenza.webp" type="image/webp"><img class="hero-image-photo" src="images/conferenza.jpg" alt="Conferenza dell'Associazione Parkinsoniani del Canavese" width="640" height="480" loading="eager" fetchpriority="high"></picture>
                         <figcaption class="hero-image-caption">Insieme, con solidarietà</figcaption>
                     </figure>
                     <div class="about-hero-stats" aria-label="Numeri dell'associazione">
@@ -140,7 +202,7 @@
                         <p>Il nostro ambito operativo si estende in particolare nel territorio del Canavese, a nord della provincia di Torino, dove vivono migliaia di persone affette da Parkinson. In questi anni abbiamo costruito una rete solidale che continua a crescere.</p>
                     </div>
                     <figure class="about-story-visual about-parallax-wrap">
-                        <img src="images/new-images/img10.jpg" alt="Momento di condivisione tra i membri dell'associazione" width="560" height="420" loading="lazy" class="about-parallax-img">
+                        <picture><source srcset="images/conferenza.webp" type="image/webp"><img src="images/conferenza.jpg" alt="Momento di condivisione tra i membri dell'associazione" width="560" height="420" loading="lazy" class="about-parallax-img" decoding="async"></picture>
                     </figure>
                 </div>
 
@@ -267,7 +329,7 @@
                                     </a>
                                 </div>
                                 <figure class="about-highlight-image about-parallax-wrap">
-                                    <img src="images/new-images/img9.jpg" alt="Attività motorie dell'associazione" width="520" height="390" loading="lazy" class="about-parallax-img">
+                                    <picture><source srcset="images/new-images/img9.webp" type="image/webp"><img src="images/new-images/img9.jpg" alt="Attività motorie dell'associazione" width="520" height="390" loading="lazy" class="about-parallax-img" decoding="async"></picture>
                                 </figure>
                             </div>
                         </article>
@@ -286,7 +348,7 @@
                                     </a>
                                 </div>
                                 <figure class="about-highlight-image about-parallax-wrap">
-                                    <img src="images/new-images/img10.jpg" alt="Laboratorio cognitivo dell'associazione" width="520" height="390" loading="lazy" class="about-parallax-img">
+                                    <picture><source srcset="images/conferenza.webp" type="image/webp"><img src="images/conferenza.jpg" alt="Laboratorio cognitivo dell'associazione" width="520" height="390" loading="lazy" class="about-parallax-img" decoding="async"></picture>
                                 </figure>
                             </div>
                         </article>
@@ -305,7 +367,7 @@
                                     </a>
                                 </div>
                                 <figure class="about-highlight-image about-parallax-wrap">
-                                    <img src="images/passeg.jpeg" alt="Passeggiata di gruppo dell'associazione" width="520" height="390" loading="lazy" class="about-parallax-img">
+                                    <picture><source srcset="images/passeg.webp" type="image/webp"><img src="images/passeg.jpeg" alt="Passeggiata di gruppo dell'associazione" width="520" height="390" loading="lazy" class="about-parallax-img" decoding="async"></picture>
                                 </figure>
                             </div>
                         </article>
@@ -365,7 +427,7 @@
                     <article class="sedi-showcase-card reveal" data-reveal data-reveal-delay="1">
                         <a href="sedi/castellamonte.html" class="sedi-showcase-link">
                             <div class="sedi-showcase-media">
-                                <img src="images/new-images/img15.jpg" alt="Palestra riabilitativa presso la sede di Castellamonte" width="400" height="280" loading="lazy">
+                                <picture><source srcset="images/new-images/img15.webp" type="image/webp"><img src="images/new-images/img15.jpg" alt="Palestra riabilitativa presso la sede di Castellamonte" width="400" height="280" loading="lazy" decoding="async"></picture>
                                 <span class="sedi-showcase-badge">Sede Legale</span>
                             </div>
                             <div class="sedi-showcase-body">
@@ -385,7 +447,7 @@
                     <article class="sedi-showcase-card reveal" data-reveal data-reveal-delay="2">
                         <a href="sedi/banchette.html" class="sedi-showcase-link">
                             <div class="sedi-showcase-media">
-                                <img src="images/P7240367SITO.jpg" alt="Sede operativa di Banchette d'Ivrea" width="400" height="280" loading="lazy">
+                                <picture><source srcset="images/P7240367SITO.webp" type="image/webp"><img src="images/P7240367SITO.jpg" alt="Sede operativa di Banchette d'Ivrea" width="400" height="280" loading="lazy" decoding="async"></picture>
                                 <span class="sedi-showcase-badge sedi-showcase-badge--alt">Canavese orientale</span>
                             </div>
                             <div class="sedi-showcase-body">
@@ -405,7 +467,7 @@
                     <article class="sedi-showcase-card reveal" data-reveal data-reveal-delay="3">
                         <a href="sedi/san-maurizio.html" class="sedi-showcase-link">
                             <div class="sedi-showcase-media">
-                                <img src="images/sanmaurizio1.jpg" alt="Sede presso l'Ospedale Fatebenefratelli di San Maurizio Canavese" width="400" height="280" loading="lazy">
+                                <picture><source srcset="images/sanmaurizio1.webp" type="image/webp"><img src="images/sanmaurizio1.jpg" alt="Sede presso l'Ospedale Fatebenefratelli di San Maurizio Canavese" width="400" height="280" loading="lazy" decoding="async"></picture>
                                 <span class="sedi-showcase-badge sedi-showcase-badge--alt">Basso Canavese</span>
                             </div>
                             <div class="sedi-showcase-body">
@@ -476,7 +538,7 @@
                 <div class="about-team-grid">
                     <article class="about-team-card reveal" data-reveal data-reveal-delay="1">
                         <div class="about-team-media">
-                            <img src="images/canti e merenda a S.Stefano di Candia.jpg" alt="Volontari dell'associazione durante un'uscita di gruppo" width="360" height="240" loading="lazy">
+                            <picture><source srcset="images/new-images/img19.webp" type="image/webp"><img src="images/new-images/img19.jpg" alt="Volontari dell'associazione durante un'uscita di gruppo" width="360" height="240" loading="lazy" decoding="async"></picture>
                         </div>
                         <div class="about-team-body">
                             <h3>Volontari Dedicati</h3>
@@ -486,7 +548,7 @@
                     </article>
                     <article class="about-team-card reveal" data-reveal data-reveal-delay="2">
                         <div class="about-team-media">
-                            <img src="images/conferenza.jpg" alt="Professionisti qualificati in un incontro formativo" width="360" height="240" loading="lazy">
+                            <picture><source srcset="images/conferenza.webp" type="image/webp"><img src="images/conferenza.jpg" alt="Professionisti qualificati in un incontro formativo" width="360" height="240" loading="lazy" decoding="async"></picture>
                         </div>
                         <div class="about-team-body">
                             <h3>Professionisti Qualificati</h3>
@@ -496,7 +558,7 @@
                     </article>
                     <article class="about-team-card reveal" data-reveal data-reveal-delay="3">
                         <div class="about-team-media">
-                            <img src="images/passeg.jpeg" alt="Famiglie e caregiver durante una passeggiata di gruppo" width="360" height="240" loading="lazy">
+                            <picture><source srcset="images/passeg.webp" type="image/webp"><img src="images/passeg.jpeg" alt="Famiglie e caregiver durante una passeggiata di gruppo" width="360" height="240" loading="lazy" decoding="async"></picture>
                         </div>
                         <div class="about-team-body">
                             <h3>Famiglie e Caregiver</h3>
@@ -565,8 +627,8 @@
         <div class="footer-main">
             <div class="container footer-grid">
                 <div class="footer-col footer-brand">
-                    <a href="index.html" class="footer-logo-link" aria-label="Home - Associazione Parkinson Canavese">
-                        <img src="images/logo.png" alt="" class="footer-logo" width="52" height="52">
+                    <a href="index.html" class="footer-logo-link">
+                        <picture><source srcset="images/logo-mark.webp" type="image/webp"><img src="images/logo-mark.png" alt="" class="footer-logo" width="52" height="52" decoding="async"></picture>
                         <span class="footer-logo-text">
                             <span class="footer-logo-title">Parkinson Canavese</span>
                             <span class="footer-logo-subtitle">Insieme, con solidarietà</span>

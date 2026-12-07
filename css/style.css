@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&display=swap');
-
 html {
   scroll-padding-top: var(--header-offset, 90px);
 }
@@ -17,8 +15,8 @@ body, html {
 }
 
 :root {
-  --primary: #6b8249;
-  --primary-color: #6b8249;
+  --primary: #546e3c;
+  --primary-color: #546e3c;
   --secondary: #3f5c42;
   --accent: #6a645a;
   --text: #2d3328;
@@ -1166,9 +1164,7 @@ body:has(.header-over-hero) {
 
 /* CTA Section */
 .cta-section {
-  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('../img/cta-bg.jpg');
-  background-size: cover;
-  background-position: center;
+  background: linear-gradient(135deg, #2c4a34 0%, #3f5c42 58%, #546e3c 100%);
   color: white;
   text-align: center;
   padding: 4rem 0;
@@ -1320,8 +1316,9 @@ body:has(.header-over-hero) {
 }
 
 .privacy-check a {
-  color: var(--primary);
-  text-decoration: none;
+  color: #2c4a34;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
 .privacy-check a:hover {
@@ -1444,7 +1441,7 @@ body:has(.header-over-hero) {
 }
 
 .info-card .info-note {
-  color: #888;
+  color: #4f5849;
   font-size: 0.95rem;
   font-weight: 400;
   margin-top: 0.3rem;
@@ -2767,7 +2764,7 @@ body:has(.header-over-hero) {
 
 .footer-note {
   font-size: 0.78rem;
-  color: #888;
+  color: #4f5849;
 }
 
 .footer-social {
@@ -3754,7 +3751,7 @@ body:has(.header-over-hero) {
 }
 .cf-signature {
   font-family: 'Dancing Script', cursive, 'Comic Sans MS', sans-serif;
-  color: #888;
+  color: #4f5849;
   font-size: 1.1em;
   border-bottom: 1px dashed #bbb;
   padding: 0 0.5em;
@@ -4008,14 +4005,26 @@ body:has(.header-over-hero) {
 
 .sede-hero--castellamonte .sede-hero-bg {
   background-image: url('../images/new-images/img15.jpg');
+  background-image: image-set(
+    url('../images/new-images/img15.webp') type('image/webp'),
+    url('../images/new-images/img15.jpg') type('image/jpeg')
+  );
 }
 
 .sede-hero--banchette .sede-hero-bg {
   background-image: url('../images/P7240367SITO.jpg');
+  background-image: image-set(
+    url('../images/P7240367SITO.webp') type('image/webp'),
+    url('../images/P7240367SITO.jpg') type('image/jpeg')
+  );
 }
 
 .sede-hero--san-maurizio .sede-hero-bg {
   background-image: url('../images/sanmaurizio1.jpg');
+  background-image: image-set(
+    url('../images/sanmaurizio1.webp') type('image/webp'),
+    url('../images/sanmaurizio1.jpg') type('image/jpeg')
+  );
 }
 
 .sede-hero-inner {
@@ -4226,7 +4235,7 @@ body:has(.header-over-hero) {
 .sede-action-btn--whatsapp {
   background: rgba(37, 211, 102, 0.1);
   border-color: rgba(37, 211, 102, 0.35);
-  color: #128C7E;
+  color: #075e54;
 }
 
 .sede-action-btn--whatsapp i {
@@ -5600,6 +5609,14 @@ body:has(.header-over-hero) {
   }
 }
 
+@media (scripting: none) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
 /* ============================================
    Unified Redesign – Home, Contatti, Africa, Legal
    ============================================ */
@@ -5690,7 +5707,8 @@ body:has(.header-over-hero) {
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
 }
 
-.home-africa-visual-panel > img {
+.home-africa-visual-panel > img,
+.home-africa-visual-panel > picture > img {
   display: block;
   width: 100%;
   aspect-ratio: 4 / 3;
@@ -6341,7 +6359,7 @@ body:has(.header-over-hero) {
   border-radius: 999px;
   background: rgba(37, 211, 102, 0.12);
   border: 1px solid rgba(37, 211, 102, 0.35);
-  color: #128C7E;
+  color: #075e54;
   font-size: 0.88rem;
   font-weight: 600;
   text-decoration: none;
@@ -6349,8 +6367,8 @@ body:has(.header-over-hero) {
 }
 
 .contatti-whatsapp-link:hover {
-  background: #25D366;
-  border-color: #25D366;
+  background: #075e54;
+  border-color: #075e54;
   color: #fff;
   transform: translateY(-1px);
   box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);
@@ -6358,7 +6376,7 @@ body:has(.header-over-hero) {
 
 .contatti-note {
   margin: 0.35rem 0 0;
-  color: #888;
+  color: #4f5849;
   font-size: 0.88rem;
 }
 
@@ -9179,7 +9197,7 @@ a.hero-africa-chip:hover {
   padding: 0.5rem 0;
   font-family: 'Segoe Script', 'Brush Script MT', cursive;
   font-size: 1.25rem;
-  color: #888;
+  color: #4f5849;
   border-bottom: 1.5px dashed rgba(129, 151, 93, 0.35);
 }
 
@@ -9983,7 +10001,8 @@ a.hero-africa-chip:hover {
   box-shadow: 0 16px 48px rgba(81, 119, 87, 0.14);
 }
 
-.act-support-visual > img {
+.act-support-visual > img,
+.act-support-visual > picture > img {
   display: block;
   width: 100%;
   height: auto;
@@ -10892,3 +10911,242 @@ a.hero-africa-chip:hover {
     padding: 0.85rem 1rem;
   }
 }
+
+
+/* ============================================================
+   Qualità 2026 – contrasto, tocco, overflow, locandina, focus
+   ============================================================ */
+html, body { overflow-x: clip; }
+
+picture { display: block; max-width: 100%; }
+.logo picture,
+.footer-logo-link picture { display: contents; }
+picture > img { max-width: 100%; }
+
+.skip-link {
+  position: absolute;
+  left: 0.75rem;
+  top: 0.75rem;
+  z-index: 10000;
+  transform: translateY(-200%);
+  background: #fff;
+  color: #2d3328;
+  padding: 0.75rem 1rem;
+  min-height: 44px;
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(0,0,0,.18);
+}
+.skip-link:focus { transform: none; }
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+.nav-link:focus-visible,
+.cta-button:focus-visible {
+  outline: 3px solid #3f5c42;
+  outline-offset: 3px;
+}
+.form-group input:focus-visible,
+.form-group textarea:focus-visible,
+.privacy-check input:focus-visible {
+  outline: 3px solid #3f5c42;
+  outline-offset: 2px;
+}
+
+a.cta-button.hero-cta-secondary {
+  background: #fff;
+  color: #3f5c42;
+  border: 2px solid #3f5c42;
+  box-shadow: none;
+}
+a.cta-button.hero-cta-secondary:hover {
+  background: #f4f7f1;
+  color: #2c4a34;
+}
+
+.activities-nav-btn,
+.copy-button,
+.submit-button,
+.header-contact,
+.mobile-menu-btn,
+.footer-social-link,
+.nav-cta,
+.nav-link {
+  min-height: 44px;
+}
+.footer-social-link {
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+@media (max-width: 768px) {
+  .footer-heading {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+}
+
+.activities-dot,
+.donations-carousel-dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  position: relative;
+}
+.activities-dot::before,
+.donations-carousel-dot::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(84, 110, 60, 0.4);
+  display: block;
+  margin: auto;
+}
+.activities-dot.is-active,
+.donations-carousel-dot.is-active {
+  background: transparent;
+  transform: none;
+}
+.activities-dot.is-active::before,
+.donations-carousel-dot.is-active::before {
+  background: #3f5c42;
+  transform: scale(1.3);
+}
+
+.privacy-check { min-height: 44px; align-items: flex-start; }
+.privacy-check input[type="checkbox"] {
+  width: 1.375rem;
+  height: 1.375rem;
+  min-width: 1.375rem;
+  margin-top: 0.15rem;
+  padding: 0;
+  accent-color: #3f5c42;
+}
+
+.legal-content, .content-block { max-width: 100%; min-width: 0; }
+.legal-table { display: block; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.sede-hero { overflow: clip; }
+.sede-hero-bg { transform: none; }
+@media (max-width: 768px) {
+  .about-anchor-nav, .donations-subnav, .sede-nav {
+    overflow-x: clip;
+    max-width: 100%;
+  }
+  .donations-subnav-list, .sede-nav-list, .about-anchor-nav-track {
+    max-width: 100%;
+  }
+}
+.donations-support-card { max-width: 100%; min-width: 0; }
+
+.news-board-main .news-card + .news-card { margin-top: 1.75rem; }
+.news-card-media--poster {
+  background: #fff;
+  aspect-ratio: 3 / 4;
+  max-height: 420px;
+  overflow: hidden;
+}
+.news-card-media--poster img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  max-height: none;
+  object-fit: cover;
+  object-position: top center;
+  background: #fff;
+}
+.news-card-media--poster::after { display: none; }
+.news-card:hover .news-card-media--poster img { transform: none; }
+.news-poster-link { display: block; cursor: zoom-in; color: inherit; text-decoration: none; }
+.news-card-media--poster .news-card-media-caption {
+  position: static;
+  color: #3f5c42;
+  background: transparent;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.92rem;
+  padding: 0.85rem 1.1rem 0.2rem;
+}
+.news-poster-hint {
+  margin: 0;
+  padding: 0 1.1rem 0.9rem;
+  font-size: 0.85rem;
+  color: #4f5849;
+}
+.news-card-place {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 0.8rem;
+  color: #3f5c42;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+dialog.lightbox {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  max-height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background: #f6f3ec;
+  box-sizing: border-box;
+}
+.lightbox::backdrop { background: rgba(28, 36, 28, 0.55); }
+.lightbox-stage {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+  align-items: center;
+}
+.lightbox-bar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  align-self: stretch;
+  display: flex;
+  justify-content: flex-end;
+  padding: 0.5rem;
+  background: linear-gradient(180deg, rgba(246, 243, 236, 0.96), rgba(246, 243, 236, 0));
+}
+.lightbox img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+  background: #fff;
+}
+.lightbox-close {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 0.9rem;
+  border: 0;
+  border-radius: 999px;
+  background: #fff;
+  color: #2d3328;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sede-map-wrap iframe { background: #e7eee4; }
